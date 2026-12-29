@@ -1,0 +1,34 @@
+name: README Stats Card
+description: Generate a GitHub stats + typing SVG card for your profile README
+inputs:
+  username:
+    description: GitHub username
+    required: true
+  output:
+    description: Output SVG path
+    default: assets/card.svg
+  theme:
+    description: dark or light
+    default: dark
+  typing-lines:
+    description: Semicolon-separated lines for a typing SVG (optional)
+    default: ''
+  typing-output:
+    description: Typing SVG output path
+    default: assets/typing.svg
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        GITHUB_TOKEN: ${{ github.token }}
+      run: |
+        mkdir -p "$(dirname '${{ inputs.output }}')"
+        node "${{ github.action_path }}/scripts/generate.mjs" "${{ inputs.username }}" "${{ inputs.output }}" "${{ inputs.theme }}"
+        if [ -n "${{ inputs.typing-lines }}" ]; then
+          mkdir -p "$(dirname '${{ inputs.typing-output }}')"
+          node "${{ github.action_path }}/scripts/generate.mjs" --typing "${{ inputs.typing-lines }}" "${{ inputs.typing-output }}"
+        fi
+branding:
+  icon: bar-chart-2
+  color: green

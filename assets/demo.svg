@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="205" viewBox="0 0 495 205" role="img" aria-label="Odiwuor Zacharia Omollo GitHub stats">
+  <style>.title{font:600 18px 'Segoe UI',Ubuntu,sans-serif;fill:#00c853}.label{font:14px 'Segoe UI',Ubuntu,sans-serif;fill:#e6edf3}.value{font:600 14px 'Segoe UI',Ubuntu,sans-serif;fill:#e6edf3}.icon{font:14px sans-serif;fill:#00c853}.sub{font:12px 'Segoe UI',Ubuntu,sans-serif;fill:#8b949e}</style>
+  <rect x="0.5" y="0.5" width="494" height="204" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="28" y="38" class="title">Odiwuor Zacharia Omollo's GitHub Stats</text>
+  <text x="467" y="38" text-anchor="end" class="sub">@omollohzack · since 2019</text>
+  <line x1="28" y1="52" x2="467" y2="52" stroke="#30363d"/>
+    <text x="28" y="86" class="icon">★</text>
+    <text x="52" y="86" class="label">Total stars</text>
+    <text x="467" y="86" text-anchor="end" class="value">89</text>
+    <text x="28" y="114" class="icon">⬢</text>
+    <text x="52" y="114" class="label">Public repos</text>
+    <text x="467" y="114" text-anchor="end" class="value">36</text>
+    <text x="28" y="142" class="icon">👥</text>
+    <text x="52" y="142" class="label">Followers</text>
+    <text x="467" y="142" text-anchor="end" class="value">12</text>
+    <text x="28" y="170" class="icon">⌘</text>
+    <text x="52" y="170" class="label">Top language</text>
+    <text x="467" y="170" text-anchor="end" class="value">TypeScript</text>
+  <text x="467" y="196" text-anchor="end" class="sub">readme-stats-card by @omollohzack</text>
+</svg>

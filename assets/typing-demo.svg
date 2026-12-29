@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="38" viewBox="0 0 640 38" role="img" aria-label="AI Engineer &amp; Full-Stack Developer — Building LLM Apps &amp; AI Agents — Open Source Contributor">
+  <style>.t{font:24px 'Fira Code',monospace;fill:#00C853}</style><clipPath id="c0"><rect x="67" y="0" height="38" width="0">
+      <animate attributeName="width" dur="11100ms" repeatCount="indefinite"
+        values="0;0;506;506;0;0" keyTimes="0;0;0.13874;0.25225000000000003;0.33332999999999996;1"/></rect></clipPath>
+    <text x="67" y="26" clip-path="url(#c0)" class="t">AI Engineer &amp; Full-Stack Developer</text>
+    <rect y="10" width="3" height="24" fill="#00C853">
+      <animate attributeName="x" dur="11100ms" repeatCount="indefinite"
+        values="67;67;573;573;67;67" keyTimes="0;0;0.13874;0.25225000000000003;0.33332999999999996;1"/>
+      <animate attributeName="opacity" dur="11100ms" repeatCount="indefinite"
+        values="0;1;1;0" keyTimes="0;0;0.33332999999999996;1"/></rect><clipPath id="c1"><rect x="104" y="0" height="38" width="0">
+      <animate attributeName="width" dur="11100ms" repeatCount="indefinite"
+        values="0;0;432;432;0;0" keyTimes="0;0.33332999999999996;0.47207;0.5855899999999999;0.66667;1"/></rect></clipPath>
+    <text x="104" y="26" clip-path="url(#c1)" class="t">Building LLM Apps &amp; AI Agents</text>
+    <rect y="10" width="3" height="24" fill="#00C853">
+      <animate attributeName="x" dur="11100ms" repeatCount="indefinite"
+        values="104;104;536;536;104;104" keyTimes="0;0.33332999999999996;0.47207;0.5855899999999999;0.66667;1"/>
+      <animate attributeName="opacity" dur="11100ms" repeatCount="indefinite"
+        values="0;1;1;0" keyTimes="0;0.33332999999999996;0.66667;1"/></rect><clipPath id="c2"><rect x="149" y="0" height="38" width="0">
+      <animate attributeName="width" dur="11100ms" repeatCount="indefinite"
+        values="0;0;343;343;0;0" keyTimes="0;0.66667;0.80541;0.91892;1;1"/></rect></clipPath>
+    <text x="149" y="26" clip-path="url(#c2)" class="t">Open Source Contributor</text>
+    <rect y="10" width="3" height="24" fill="#00C853">
+      <animate attributeName="x" dur="11100ms" repeatCount="indefinite"
+        values="149;149;492;492;149;149" keyTimes="0;0.66667;0.80541;0.91892;1;1"/>
+      <animate attributeName="opacity" dur="11100ms" repeatCount="indefinite"
+        values="0;1;1;0" keyTimes="0;0.66667;1;1"/></rect>
+</svg>
